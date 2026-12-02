@@ -1,9 +1,12 @@
 # 💫 About Me:
+
 ### Hi there 👋 I am Fredy Kiprotich Langat.<br><br>
 - 🔭 I build production RAG pipelines, predictive models, and full-stack data applications.<br>
 - 📔 I’m currently scaling my expertise in statistical modeling, LLM evaluation, and end-to-end ML deployment.<br>
 - 🌐 I share technical breakdowns and data science stories on [Medium](https://medium.com/@devfredy).<br>
-- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/your-profile) · [Portfolio](https://portfolio-nine-nu-42.vercel.app/)<br><br>### More about me<br>- 📝 [Medium Articles](https://medium.com/@devfredy)<br>
+- 📫 How to reach me: [LinkedIn](https://linkedin.com/in/your-profile) · [Portfolio](https://portfolio-nine-nu-42.vercel.app/)<br><br>
+
+### More about me<br>- 📝 [Medium Articles](https://medium.com/@devfredy)<br>
 - 🚀 [Data Science & AI Portfolio](https://portfolio-nine-nu-42.vercel.app/)<br><br>![Fredy's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dev-Fredy&show_icons=true&theme=tokyonight&hide_border=true)<br><br>
 ### Latest Technical Writing<br><!-- BLOG-POST-LIST:START --><br>
 - [Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant](https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a)<br><!-- BLOG-POST-LIST:END -->
