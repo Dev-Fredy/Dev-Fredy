@@ -102,13 +102,12 @@
 ## 📝 Latest Medium Articles
 
 <!-- ============================================================= -->
-<!--  DIAGONAL WAVE WRAPPER — static blurred shine (GitHub strips  -->
-<!--  <animate>, so this is rendered as an intentional glass       -->
-<!--  highlight. blog-post-workflow injects posts between the      -->
-<!--  START/END markers below — DO NOT remove those comments.      -->
+<!--  DIAGONAL WAVE WRAPPER — article cards with featured images   -->
+<!--  Using github-readme-medium-recent-article to render a full    -->
+<!--  card (image + title) inside the wave container.              -->
 <!-- ============================================================= -->
 
-<div align="center" style="position: relative; padding: 20px 16px; border-radius: 16px; border: 1px solid #30363d; background: linear-gradient(145deg, #0d1117 0%, #161b22 100%); overflow: hidden;">
+<div align="center" style="position: relative; padding: 24px 16px; border-radius: 16px; border: 1px solid #30363d; background: linear-gradient(145deg, #0d1117 0%, #161b22 100%); overflow: hidden;">
 
   <!-- Diagonal blurred white wave overlay (behind content, in front of bg) -->
   <svg width="100%" height="100%" viewBox="0 0 800 260" preserveAspectRatio="none"
@@ -146,11 +145,18 @@
     <rect x="-25%" y="-25%" width="150%" height="150%" fill="url(#diagWave2)" filter="url(#diagBlur2)" />
   </svg>
 
-  <!-- ⬇️ blog-post-workflow injects posts between these markers ⬇️ -->
-  <!-- BLOG-POST-LIST:START -->
-- [Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant](https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a?source=rss-de798299f90b------2)
-<!-- BLOG-POST-LIST:END -->
-  <!-- ⬆️ do not delete the markers above ⬆️ -->
+  <!-- ⬇️ Medium article card with featured image (rendered by external service) ⬇️ -->
+  <a href="https://medium.com/@devfredy" target="_blank" style="position: relative; z-index: 1; display: inline-block; max-width: 100%;">
+    <img src="https://github-readme-medium-recent-article.vercel.app/medium/@devfredy/0"
+         alt="Latest Medium article"
+         style="display: block; width: 100%; max-width: 600px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.4);" />
+  </a>
+
+  <!-- ⬇️ Optional: text list from your workflow as fallback (below the card) -->
+  <div style="position: relative; z-index: 1; margin-top: 16px; font-size: 0.85em; color: #8b949e;">
+    <!-- BLOG-POST-LIST:START -->
+    <!-- BLOG-POST-LIST:END -->
+  </div>
 
 </div>
 
