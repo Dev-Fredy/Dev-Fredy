@@ -16,6 +16,7 @@ jobs:
       - name: Pull in Medium posts
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://medium.com/feed/@YOUR_MEDIUM_HANDLE"
+          feed_list: "https://medium.com/feed/@devfredy"
           max_post_count: "4"
-          template: "<table><tr><td><a href=\"$url\"><img src=\"$img\" width=\"180\" alt=\"$title\"/></a></td><td><a href=\"$url\"><b>$title</b></a><br/>$description</td></tr></table>\n"
+          template: |
+            <table><tr><td><a href="$url"><img src="$img" width="180" alt="$title"/></a></td><td><a href="$url"><b>$title</b></a><br/>$description</td></tr></table>
