@@ -7,7 +7,8 @@
 - 📫 How to reach me: [LinkedIn](https://linkedin.com/in/your-profile) · [Portfolio](https://portfolio-nine-nu-42.vercel.app/)<br><br>
 
 ### More about me<br>- 📝 [Medium Articles](https://medium.com/@devfredy)<br>
-- 🚀 [Data Science & AI Portfolio](https://portfolio-nine-nu-42.vercel.app/)<br><br>![Fredy's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dev-Fredy&show_icons=true&theme=tokyonight&hide_border=true)<br><br>
+- 🚀 [Data Science & AI Portfolio](https://portfolio-nine-nu-42.vercel.app/)<br><br>
+![Fredy's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dev-Fredy&show_icons=true&theme=tokyonight&hide_border=true)<br><br>
 ### Latest Technical Writing<br><!-- BLOG-POST-LIST:START --><br>
 - [Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant](https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a)<br><!-- BLOG-POST-LIST:END -->
 
