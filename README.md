@@ -13,4 +13,5 @@
 
 ### Latest Technical Writing
 <!-- BLOG-POST-LIST:START -->
+- [Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant](https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a?source=rss-de798299f90b------2)
 <!-- BLOG-POST-LIST:END -->
