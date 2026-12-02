@@ -12,6 +12,4 @@
 ![Fredy's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dev-Fredy&show_icons=true&theme=tokyonight&hide_border=true)
 
 ### Latest Technical Writing
-<!-- BLOG-POST-LIST:START -->
-- [Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant](https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a?source=rss-de798299f90b------2)
-<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START --><table><tr><td><a href="https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a?source=rss-de798299f90b------2"><img src="$img" width="180" alt="Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant"/></a></td><td><a href="https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a?source=rss-de798299f90b------2"><b>Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant</b></a><br/></td></tr></table><!-- BLOG-POST-LIST:END -->
