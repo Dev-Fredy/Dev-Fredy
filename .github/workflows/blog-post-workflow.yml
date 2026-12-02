@@ -1,8 +1,8 @@
 name: Latest Medium Posts
 on:
   schedule:
-    - cron: '0 */6 * * *' # Runs every 6 hours
-  workflow_dispatch:      # Lets you trigger it manually with 1 click
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
 
 jobs:
   update-readme-with-blog:
@@ -17,6 +17,4 @@ jobs:
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
           feed_list: "https://medium.com/feed/@devfredy"
-          max_post_count: "4"
-          template: |
-            <table><tr><td><a href="$url"><img src="$img" width="180" alt="$title"/></a></td><td><a href="$url"><b>$title</b></a><br/>$description</td></tr></table>
+          max_post_count: "5"
