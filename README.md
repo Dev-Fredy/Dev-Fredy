@@ -155,7 +155,8 @@
   <!-- ⬇️ Optional: text list from your workflow as fallback (below the card) -->
   <div style="position: relative; z-index: 1; margin-top: 16px; font-size: 0.85em; color: #8b949e;">
     <!-- BLOG-POST-LIST:START -->
-    <!-- BLOG-POST-LIST:END -->
+- [Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant](https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a?source=rss-de798299f90b------2)
+<!-- BLOG-POST-LIST:END -->
   </div>
 
 </div>
