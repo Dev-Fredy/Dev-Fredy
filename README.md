@@ -1,10 +1,10 @@
 <div align="center">
 
-# 💫 Hi there, I'm Fredy Kiprotich Langat 👋
+# Hi, I'm Fredy Kiprotich Langat
 
 **I build production RAG pipelines, predictive models, and full-stack data applications.**
 
-<sub>📔 Currently scaling expertise in statistical modeling · LLM evaluation · end-to-end ML deployment</sub>
+<sub>Currently working on statistical modeling, LLM evaluation, and end-to-end ML deployment.</sub>
 
 <p>
   <a href="https://linkedin.com/in/fredy-langat-56335533b">
@@ -22,11 +22,7 @@
 
 ---
 
-## 💻 Tech Stack
-
-<details open>
-<summary><b>Click to expand / collapse</b></summary>
-<br/>
+## Tech Stack
 
 <div align="center">
 
@@ -70,11 +66,9 @@
 
 </div>
 
-</details>
-
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <div align="center">
 
@@ -89,75 +83,13 @@
 
 ---
 
-## ✍️ Random Dev Quote
+## Latest Article
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-
-</div>
-
----
-
-## 📝 Latest Medium Articles
-
-<!-- ============================================================= -->
-<!--  DIAGONAL WAVE WRAPPER — article cards with featured images   -->
-<!--  Using github-readme-medium-recent-article to render a full    -->
-<!--  card (image + title) inside the wave container.              -->
-<!-- ============================================================= -->
-
-<div align="center" style="position: relative; padding: 24px 16px; border-radius: 16px; border: 1px solid #30363d; background: linear-gradient(145deg, #0d1117 0%, #161b22 100%); overflow: hidden;">
-
-  <!-- Diagonal blurred white wave overlay (behind content, in front of bg) -->
-  <svg width="100%" height="100%" viewBox="0 0 800 260" preserveAspectRatio="none"
-       style="position: absolute; top: 0; left: 0; pointer-events: none; opacity: 0.22;" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="diagWave" x1="0%" y1="0%" x2="100%" y2="100%">
-        <stop offset="0%"   stop-color="#ffffff" stop-opacity="0" />
-        <stop offset="38%"  stop-color="#ffffff" stop-opacity="0.05" />
-        <stop offset="48%"  stop-color="#ffffff" stop-opacity="0.85" />
-        <stop offset="52%"  stop-color="#ffffff" stop-opacity="0.85" />
-        <stop offset="62%"  stop-color="#ffffff" stop-opacity="0.05" />
-        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-      </linearGradient>
-      <filter id="diagBlur" x="-20%" y="-20%" width="140%" height="140%">
-        <feGaussianBlur stdDeviation="10" />
-      </filter>
-    </defs>
-    <rect x="-25%" y="-25%" width="150%" height="150%" fill="url(#diagWave)" filter="url(#diagBlur)" />
-  </svg>
-
-  <!-- Second diagonal band for a layered, glassy look -->
-  <svg width="100%" height="100%" viewBox="0 0 800 260" preserveAspectRatio="none"
-       style="position: absolute; top: 0; left: 0; pointer-events: none; opacity: 0.12;" xmlns="http://www.w3.org/2000/svg">
-    <defs>
-      <linearGradient id="diagWave2" x1="100%" y1="0%" x2="0%" y2="100%">
-        <stop offset="0%"   stop-color="#ffffff" stop-opacity="0" />
-        <stop offset="45%"  stop-color="#ffffff" stop-opacity="0.6" />
-        <stop offset="55%"  stop-color="#ffffff" stop-opacity="0.6" />
-        <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-      </linearGradient>
-      <filter id="diagBlur2">
-        <feGaussianBlur stdDeviation="14" />
-      </filter>
-    </defs>
-    <rect x="-25%" y="-25%" width="150%" height="150%" fill="url(#diagWave2)" filter="url(#diagBlur2)" />
-  </svg>
-
-  <!-- ⬇️ Medium article card with featured image (rendered by external service) ⬇️ -->
-  <a href="https://medium.com/@devfredy" target="_blank" style="position: relative; z-index: 1; display: inline-block; max-width: 100%;">
-    <img src="https://github-readme-medium-recent-article.vercel.app/medium/@devfredy/0"
-         alt="Latest Medium article"
-         style="display: block; width: 100%; max-width: 600px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.4);" />
-  </a>
-
-  <!-- ⬇️ Optional: text list from your workflow as fallback (below the card) -->
-  <div style="position: relative; z-index: 1; margin-top: 16px; font-size: 0.85em; color: #8b949e;">
-    <!-- BLOG-POST-LIST:START -->
-- [Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant](https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a?source=rss-de798299f90b------2)
-<!-- BLOG-POST-LIST:END -->
-  </div>
+<a href="https://medium.com/@devfredy/teaching-a-smartphone-camera-to-see-building-a-real-time-audio-navigation-assistant-05d2a8ec8f8a">
+  <img src="https://github-readme-medium-recent-article.vercel.app/medium/@devfredy/0" alt="Teaching a Smartphone Camera to See: Building a Real-Time Audio Navigation Assistant" width="600" />
+</a>
 
 </div>
 
